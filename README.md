@@ -1,3 +1,14 @@
+---
+title: LLM Fine-Tuning Pipeline
+emoji: 🧠
+colorFrom: purple
+colorTo: indigo
+sdk: docker
+app_port: 7860
+pinned: false
+license: mit
+---
+
 <div align="center">
 
 # 🧠 LLM Fine-Tuning Pipeline
